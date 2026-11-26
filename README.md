@@ -16,7 +16,7 @@ SpendWise is a responsive web application designed to help users track their mon
 * **Main Branch:** `main`
 
 ## Live Netlify Website URL
-* **Live Application:** [https://netlify.app](https://my-budget-tracker-kfmr.netlify.app/)
+* **Live Application:** (https://my-budget-tracker-kfmr.netlify.app/)
 
 ## Deployment Process Summary
 1. **Project Preparation:** Reviewed the local SpendWise directory structure to ensure `index.html` was properly placed at the root and all asset, stylesheet, and script references used relative paths.
